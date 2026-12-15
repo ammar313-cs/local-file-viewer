@@ -1,0 +1,8 @@
+{"ts":"2026-12-07T09:00:00Z","level":"info","event":"viewer.start","port":47821,"mode":"launchd"}
+{"ts":"2026-12-07T09:00:01Z","level":"info","event":"tab.open","tabs":1,"path":"/fixtures/documents/guide.md"}
+{"ts":"2026-12-07T09:00:02Z","level":"info","event":"convert.start","tool":"libreoffice","target":"pdf"}
+{"ts":"2026-12-07T09:00:05Z","level":"info","event":"convert.done","tool":"libreoffice","ms":3120,"cached":false}
+{"ts":"2026-12-07T09:00:09Z","level":"warn","event":"text.partial","bytes":7340089,"shown":2097152}
+{"ts":"2026-12-07T09:00:12Z","level":"error","event":"convert.failed","tool":"sips","code":"conversion_failed"}
+{"ts":"2026-12-07T09:01:00Z","level":"info","event":"tab.close","tabs":0}
+{"ts":"2026-12-07T09:01:10Z","level":"info","event":"viewer.exit","reason":"idle","graceSeconds":10}

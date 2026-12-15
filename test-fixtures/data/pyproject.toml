@@ -1,0 +1,31 @@
+# Synthetic pyproject fixture for the Local File Viewer tests.
+[project]
+name = "synthetic-fixture"
+version = "0.1.0"
+description = "A synthetic package that exists only as a viewer test fixture"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Synthetic Fixture Author" }]
+dependencies = [
+  "requests>=2.32",
+  "pydantic>=2.9,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[project.scripts]
+synthetic-fixture = "synthetic_fixture.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

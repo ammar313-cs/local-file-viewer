@@ -1,0 +1,64 @@
+From: Sample Sender <sender@example.com>
+To: Test Recipient <recipient@example.org>
+Subject: Synthetic fixture: weekly status
+Date: Mon, 07 Dec 2026 09:30:00 +0000
+Message-ID: <fixture-0001@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7879569858180185611=="
+
+--===============7879569858180185611==
+Content-Type: multipart/alternative;
+ boundary="===============4461743745868913315=="
+
+--===============4461743745868913315==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+This is the plain text part of a synthetic test email.
+The HTML part has an inline image and a blocked remote image.
+
+Regards,
+Sample Sender
+
+--===============4461743745868913315==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============6623723901957066891=="
+
+--===============6623723901957066891==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:sans-serif} .note{color:#555}</style></he=
+ad><body><h2>Weekly status</h2><p>This is the <b>HTML part</b> of a synthetic=
+ test email.</p><p>Inline image (cid):</p><p><img src=3D"cid:179659992469.394=
+32.4442711587986848091@example.com" alt=3D"inline sample" width=3D"64" height=
+=3D"64"></p><p class=3D"note">Remote tracker below. The viewer must block it:=
+</p><p><img src=3D"https://example.com/track.png" alt=3D"remote tracker" widt=
+h=3D"1" height=3D"1"></p></body></html>
+
+--===============6623723901957066891==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="inline.png"
+Content-ID: <179659992469.39432.4442711587986848091@example.com>
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAFElEQVR4nGPUqDjBgA0wYRUdtBIA
+HOcBeDC+JtEAAAAASUVORK5CYII=
+
+--===============6623723901957066891==--
+
+--===============4461743745868913315==--
+
+--===============7879569858180185611==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="checklist.txt"
+MIME-Version: 1.0
+
+U3ludGhldGljIGNoZWNrbGlzdAotIFt4XSBpdGVtIG9uZQotIFsgXSBpdGVtIHR3bwo=
+
+--===============7879569858180185611==--

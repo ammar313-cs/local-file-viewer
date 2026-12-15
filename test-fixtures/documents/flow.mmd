@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant U as Reader
+    participant P as Viewer page
+    participant S as Viewer server
+    U->>P: Open flow.mmd
+    P->>S: GET /api/info
+    S-->>P: File info
+    P->>S: GET /raw file bytes
+    S-->>P: Diagram text
+    Note over P: Mermaid draws the diagram in the page
+    P-->>U: Show the diagram

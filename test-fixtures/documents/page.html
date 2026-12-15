@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Synthetic HTML Fixture</title>
+  <style>
+    body { font-family: Georgia, serif; margin: 2rem; background: #f6f4ee; color: #222; }
+    h1 { color: #2867c8; border-bottom: 3px solid #d88c28; padding-bottom: 0.3rem; }
+    .card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; max-width: 40rem; }
+    .warning { color: #a33; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Synthetic HTML fixture</h1>
+  <div class="card">
+    <p>This page tests the HTML renderer. The CSS above must apply.</p>
+    <p class="warning">The script below must NOT run. If an alert box opens, the sandbox failed.</p>
+    <p>A relative image from the sibling folder:</p>
+    <img src="../images/sample.png" alt="Sample image" width="320" height="200">
+    <p><a href="guide.md">A relative link to guide.md</a></p>
+  </div>
+  <script>alert(1)</script>
+  <script>document.body.insertAdjacentHTML('beforeend', '<p id="script-ran">SCRIPT RAN - sandbox failed</p>');</script>
+</body>
+</html>

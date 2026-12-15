@@ -1,0 +1,34 @@
+# Synthetic settings fixture for the Local File Viewer tests.
+# No value in this file is used by a real program.
+viewer:
+  name: Local File Viewer
+  bind: 127.0.0.1
+  port: 47821
+  timings:
+    startup_grace: 30s
+    idle_grace: 10s
+roots:
+  - key: desktop
+    label: "Desktop"
+    theme: library
+  - key: documents
+    label: Documents
+    theme: library
+converters:
+  libreoffice: { target: pdf, timeout_seconds: 120 }
+  sips: { target: jpeg }
+  afconvert: { target: m4a }
+anchors:
+  defaults: &defaults
+    retries: 3
+    enabled: true
+  custom:
+    <<: *defaults
+    retries: 5
+multiline: |
+  This is a literal block.
+  It keeps its line breaks.
+folded: >
+  This is a folded block.
+  It joins its lines.
+empty_value: ~

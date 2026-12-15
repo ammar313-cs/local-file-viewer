@@ -1,0 +1,11 @@
+# Front-end dependencies
+web/node_modules/
+
+# Generated front-end bundle. A placeholder index.html + assets/.gitkeep are committed so the
+# Go server's //go:embed compiles and `go test` runs. A real build (node web/build.mjs) fills these.
+server/internal/assets/dist/assets/*
+!server/internal/assets/dist/assets/.gitkeep
+
+# macOS and logs
+.DS_Store
+*.log

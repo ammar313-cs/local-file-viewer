@@ -1,0 +1,44 @@
+// Synthetic SCSS fixture for the code renderer.
+@use "sass:math";
+
+$brand: #2867c8;
+$accent: #d88c28;
+$radius: 8px;
+$breakpoints: (small: 480px, medium: 768px, large: 1200px);
+
+@mixin respond-to($name) {
+  $width: map-get($breakpoints, $name);
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+%card-base {
+  border-radius: $radius;
+  padding: math.div(24px, 2);
+}
+
+.card {
+  @extend %card-base;
+  background: lighten($brand, 45%);
+  border: 1px solid darken($brand, 10%);
+
+  &__title {
+    color: $brand;
+    font-weight: 600;
+
+    &:hover {
+      color: $accent;
+    }
+  }
+
+  @include respond-to(medium) {
+    padding: 24px;
+  }
+}
+
+@each $name, $width in $breakpoints {
+  .hide-#{$name} {
+    @media (max-width: $width) { display: none; }
+  }
+}

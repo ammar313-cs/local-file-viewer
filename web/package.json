@@ -1,0 +1,30 @@
+{
+  "name": "local-file-viewer-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser front end of the Local File Viewer. Built into the Go server with esbuild.",
+  "type": "module",
+  "license": "ISC",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@kenjiuno/msgreader": "1.29.0",
+    "@vscode/markdown-it-katex": "1.1.2",
+    "buffer": "6.0.3",
+    "docx-preview": "0.4.1",
+    "dompurify": "3.5.1",
+    "katex": "0.19.1",
+    "markdown-it": "15.0.3",
+    "mermaid": "12.4.1",
+    "pdfjs-dist": "6.5.438",
+    "postal-mime": "4.2.1",
+    "shiki": "4.6.0",
+    "sql.js": "1.17.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
